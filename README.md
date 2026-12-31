@@ -92,10 +92,10 @@ An automatic temperature-controlled fan system using an LM35 temperature sensor 
 
 **Development & Deployment**
 - Visual Studio Code
-- Git
+- Claude
 - GitHub
 - Vercel
-- Google Antigravity
+- ChatGPT
 
 ## 📁 Repository Structure
 
